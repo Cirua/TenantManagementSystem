@@ -26,4 +26,4 @@ Screens → TenantViewModel (LiveData) → TenantRepository → Room
 | 3 Room | Faith Langat | 189688 | (https://github.com/Cirua/TenantManagementSystem/pull/2) |
 | 4 Screens | Lianne Nduku | 189594 | (http://github.com/Cirua/TenantManagementSystem/pull/3) |
 | 5 Data integration | Prince Mwaniki | 188924 | (https://github.com/Cirua/TenantManagementSystem/pull/4) |
-| 6 Release | Moses Karinge | 190150 | (link) |
+| 6 Release | Moses Karinge | 190150 |  |
